@@ -1,0 +1,368 @@
+{
+  "durationSec": 61.87,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voFile": "d:\\Radit\\test motion\\test motion\\public\\chelsea-city-ae\\vo-chelsea-city-ae.mp3",
+  "whooshFile": "d:\\Radit\\test motion\\test motion\\public\\chelsea-city-ae\\sfx-whoosh.wav",
+  "popFile": "d:\\Radit\\test motion\\test motion\\public\\chelsea-city-ae\\sfx-pop.wav",
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "start": 0,
+      "end": 9.668
+    },
+    {
+      "sceneNumber": 2,
+      "start": 9.668,
+      "end": 28.974
+    },
+    {
+      "sceneNumber": 3,
+      "start": 28.974,
+      "end": 43.981
+    },
+    {
+      "sceneNumber": 4,
+      "start": 43.981,
+      "end": 61.87
+    }
+  ],
+  "subtitles": [
+    {
+      "text": "DINI HARI NANTI",
+      "start": 0.1,
+      "end": 0.975
+    },
+    {
+      "text": "PUKUL SETENGAH SATU",
+      "start": 0.975,
+      "end": 2.083
+    },
+    {
+      "text": "WIB, CHELSEA ASUHAN",
+      "start": 2.083,
+      "end": 3.191
+    },
+    {
+      "text": "XABI ALONSO BAKAL",
+      "start": 3.191,
+      "end": 4.183
+    },
+    {
+      "text": "MENJALANI UJIAN PALING",
+      "start": 4.183,
+      "end": 5.466
+    },
+    {
+      "text": "BERAT MUSIM INI,",
+      "start": 5.466,
+      "end": 6.399
+    },
+    {
+      "text": "TANTANG MANCHESTER CITY",
+      "start": 6.399,
+      "end": 7.741
+    },
+    {
+      "text": "LANGSUNG DI STADION",
+      "start": 7.741,
+      "end": 8.849
+    },
+    {
+      "text": "ETIHAD!",
+      "start": 8.849,
+      "end": 9.257
+    },
+    {
+      "text": "SECARA REKOR PERTEMUAN,",
+      "start": 9.668,
+      "end": 10.726
+    },
+    {
+      "text": "CHELSEA MEMANG KALAH",
+      "start": 10.726,
+      "end": 11.646
+    },
+    {
+      "text": "TELAK KARENA NGGAK",
+      "start": 11.646,
+      "end": 12.473
+    },
+    {
+      "text": "PERNAH MENANG DALAM",
+      "start": 12.473,
+      "end": 13.347
+    },
+    {
+      "text": "LIMA DUEL TERAKHIR",
+      "start": 13.347,
+      "end": 14.175
+    },
+    {
+      "text": "LAWAN CITY.",
+      "start": 14.175,
+      "end": 14.681
+    },
+    {
+      "text": "TAPI KALAU LIHAT",
+      "start": 15.009,
+      "end": 15.807
+    },
+    {
+      "text": "TREN TERBARU, THE",
+      "start": 15.807,
+      "end": 16.654
+    },
+    {
+      "text": "BLUES YANG SEKARANG",
+      "start": 16.654,
+      "end": 17.601
+    },
+    {
+      "text": "ADA DI POSISI",
+      "start": 17.601,
+      "end": 18.249
+    },
+    {
+      "text": "TUJUH KLASEMEN LAGI",
+      "start": 18.249,
+      "end": 19.196
+    },
+    {
+      "text": "PANAS-PANASNYA HABIS SIKAT",
+      "start": 19.196,
+      "end": 20.492
+    },
+    {
+      "text": "CRYSTAL PALACE DUA-SATU",
+      "start": 20.492,
+      "end": 21.638
+    },
+    {
+      "text": "DAN BANTAI LIVERPOOL",
+      "start": 21.638,
+      "end": 22.635
+    },
+    {
+      "text": "TIGA-NOL!",
+      "start": 22.635,
+      "end": 23.084
+    },
+    {
+      "text": "SEBALIKNYA, MAN CITY",
+      "start": 23.429,
+      "end": 24.459
+    },
+    {
+      "text": "DI PERINGKAT DUA",
+      "start": 24.459,
+      "end": 25.283
+    },
+    {
+      "text": "JUSTRU LAGI GOYAH",
+      "start": 25.283,
+      "end": 26.158
+    },
+    {
+      "text": "SETELAH DITAHAN BRENTFORD",
+      "start": 26.158,
+      "end": 27.445
+    },
+    {
+      "text": "DAN KALAH DARI",
+      "start": 27.445,
+      "end": 28.166
+    },
+    {
+      "text": "BARCELONA.",
+      "start": 28.166,
+      "end": 28.681
+    },
+    {
+      "text": "JELANG LAGA KRUSIAL",
+      "start": 28.974,
+      "end": 29.949
+    },
+    {
+      "text": "INI, XABI ALONSO",
+      "start": 29.949,
+      "end": 30.77
+    },
+    {
+      "text": "NEGESIN KALAU KEMENANGAN",
+      "start": 30.77,
+      "end": 32.002
+    },
+    {
+      "text": "ATAS LIVERPOOL KEMARIN",
+      "start": 32.002,
+      "end": 33.131
+    },
+    {
+      "text": "UDAH JADI MASA",
+      "start": 33.131,
+      "end": 33.849
+    },
+    {
+      "text": "LALU.",
+      "start": 33.849,
+      "end": 34.106
+    },
+    {
+      "text": "BUAT CURI POIN",
+      "start": 34.347,
+      "end": 35.046
+    },
+    {
+      "text": "DI ETIHAD, ALONSO",
+      "start": 35.046,
+      "end": 35.894
+    },
+    {
+      "text": "NUNTUT COLE PALMER",
+      "start": 35.894,
+      "end": 36.792
+    },
+    {
+      "text": "DAN KAWAN-KAWAN TAMPIL",
+      "start": 36.792,
+      "end": 37.89
+    },
+    {
+      "text": "LENGKAP, BUKAN CUMA",
+      "start": 37.89,
+      "end": 38.838
+    },
+    {
+      "text": "SOAL TAKTIK PAS",
+      "start": 38.838,
+      "end": 39.587
+    },
+    {
+      "text": "PEGANG BOLA, TAPI",
+      "start": 39.587,
+      "end": 40.435
+    },
+    {
+      "text": "JUGA SOAL KEBERANIAN,",
+      "start": 40.435,
+      "end": 41.483
+    },
+    {
+      "text": "KEDEWASAAN, DAN KETAHANAN",
+      "start": 41.483,
+      "end": 42.731
+    },
+    {
+      "text": "MENTAL DI LAGA",
+      "start": 42.731,
+      "end": 43.43
+    },
+    {
+      "text": "BESAR.",
+      "start": 43.43,
+      "end": 43.729
+    },
+    {
+      "text": "JUJUR MENURUT GUE,",
+      "start": 43.981,
+      "end": 44.893
+    },
+    {
+      "text": "LAGA INI BAKAL",
+      "start": 44.893,
+      "end": 45.603
+    },
+    {
+      "text": "JADI PEMBUKTIAN NYATA",
+      "start": 45.603,
+      "end": 46.667
+    },
+    {
+      "text": "APAKAH KEBANGKITAN CHELSEA",
+      "start": 46.667,
+      "end": 47.985
+    },
+    {
+      "text": "BARENG XABI ALONSO",
+      "start": 47.985,
+      "end": 48.898
+    },
+    {
+      "text": "UDAH SIAP BERSAING",
+      "start": 48.898,
+      "end": 49.81
+    },
+    {
+      "text": "DI PAPAN ATAS",
+      "start": 49.81,
+      "end": 50.469
+    },
+    {
+      "text": "ATAU BELUM, APALAGI",
+      "start": 50.469,
+      "end": 51.432
+    },
+    {
+      "text": "CITY PASTI NGAMUK",
+      "start": 51.432,
+      "end": 52.294
+    },
+    {
+      "text": "CARI PELAMPIASAN DI",
+      "start": 52.294,
+      "end": 53.257
+    },
+    {
+      "text": "KANDANG SENDIRI.",
+      "start": 53.257,
+      "end": 54.068
+    },
+    {
+      "text": "KALAU PREDIKSI KALIAN",
+      "start": 54.348,
+      "end": 55.323
+    },
+    {
+      "text": "GIMANA NIH, CHELSEA",
+      "start": 55.323,
+      "end": 56.205
+    },
+    {
+      "text": "BAKAL BAWA PULANG",
+      "start": 56.205,
+      "end": 56.995
+    },
+    {
+      "text": "TIGA POIN ATAU",
+      "start": 56.995,
+      "end": 57.645
+    },
+    {
+      "text": "MAN CITY YANG",
+      "start": 57.645,
+      "end": 58.249
+    },
+    {
+      "text": "MENANG DI ETIHAD?",
+      "start": 58.249,
+      "end": 59.038
+    },
+    {
+      "text": "TULIS PREDIKSI SKOR",
+      "start": 59.038,
+      "end": 59.92
+    },
+    {
+      "text": "KALIAN DI KOLOM",
+      "start": 59.92,
+      "end": 60.617
+    },
+    {
+      "text": "KOMENTAR YA!",
+      "start": 60.617,
+      "end": 61.174
+    }
+  ]
+}

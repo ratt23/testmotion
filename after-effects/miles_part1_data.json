@@ -1,0 +1,1168 @@
+{
+  "id": "MilesMoralesPart1",
+  "audioFile": "vo-miles-part1-master.mp3",
+  "popSfxFile": "pop.mp3",
+  "audioDurationSec": 112.614,
+  "totalFrames": 3415,
+  "sceneFrames": {
+    "scene1": {
+      "from": 0,
+      "duration": 895
+    },
+    "scene2": {
+      "from": 895,
+      "duration": 878
+    },
+    "scene3": {
+      "from": 1773,
+      "duration": 809
+    },
+    "scene4": {
+      "from": 2582,
+      "duration": 833
+    }
+  },
+  "gifs": {
+    "scene1": "Gemini_Generated_Gif_yqp7syqp7syqp7sy.gif",
+    "scene2": "Gemini_Generated_Gif_ch7duuch7duuch7d.gif",
+    "scene3": "Gemini_Generated_Gif_lwpgnwlwpgnwlwpg.gif",
+    "scene4": "Gemini_Generated_Gif_yw0lwuyw0lwuyw0l.gif"
+  },
+  "words": [
+    {
+      "text": "Ini",
+      "startSec": 0.133,
+      "endSec": 0.404
+    },
+    {
+      "text": "adalah",
+      "startSec": 0.404,
+      "endSec": 0.944
+    },
+    {
+      "text": "awal",
+      "startSec": 0.944,
+      "endSec": 1.305
+    },
+    {
+      "text": "kisah",
+      "startSec": 1.305,
+      "endSec": 1.755
+    },
+    {
+      "text": "Miles",
+      "startSec": 1.755,
+      "endSec": 2.206,
+      "isKeyword": true
+    },
+    {
+      "text": "Morales,",
+      "startSec": 2.206,
+      "endSec": 3.044,
+      "isKeyword": true
+    },
+    {
+      "text": "dan",
+      "startSec": 3.044,
+      "endSec": 3.314
+    },
+    {
+      "text": "semuanya",
+      "startSec": 3.314,
+      "endSec": 4.035
+    },
+    {
+      "text": "dimulai",
+      "startSec": 4.035,
+      "endSec": 4.666
+    },
+    {
+      "text": "dari",
+      "startSec": 4.666,
+      "endSec": 5.027
+    },
+    {
+      "text": "malam",
+      "startSec": 5.027,
+      "endSec": 5.477
+    },
+    {
+      "text": "gugurnya",
+      "startSec": 5.477,
+      "endSec": 6.198
+    },
+    {
+      "text": "sang",
+      "startSec": 6.198,
+      "endSec": 6.559
+    },
+    {
+      "text": "pahlawan",
+      "startSec": 6.559,
+      "endSec": 7.279
+    },
+    {
+      "text": "legendaris,",
+      "startSec": 7.279,
+      "endSec": 8.388
+    },
+    {
+      "text": "Peter",
+      "startSec": 8.388,
+      "endSec": 8.838,
+      "isKeyword": true
+    },
+    {
+      "text": "Parker!",
+      "startSec": 8.838,
+      "endSec": 9.541
+    },
+    {
+      "text": "Dalam",
+      "startSec": 10.303,
+      "endSec": 10.693
+    },
+    {
+      "text": "kondisi",
+      "startSec": 10.693,
+      "endSec": 11.238
+    },
+    {
+      "text": "terluka",
+      "startSec": 11.238,
+      "endSec": 11.783
+    },
+    {
+      "text": "parah",
+      "startSec": 11.783,
+      "endSec": 12.173
+    },
+    {
+      "text": "di",
+      "startSec": 12.173,
+      "endSec": 12.344
+    },
+    {
+      "text": "Forest",
+      "startSec": 12.344,
+      "endSec": 12.811
+    },
+    {
+      "text": "Hills,",
+      "startSec": 12.811,
+      "endSec": 13.38
+    },
+    {
+      "text": "Queens,",
+      "startSec": 13.38,
+      "endSec": 14.026,
+      "isKeyword": true
+    },
+    {
+      "text": "Peter",
+      "startSec": 14.026,
+      "endSec": 14.416,
+      "isKeyword": true
+    },
+    {
+      "text": "bertarung",
+      "startSec": 14.416,
+      "endSec": 15.117
+    },
+    {
+      "text": "mati-matian",
+      "startSec": 15.117,
+      "endSec": 15.896
+    },
+    {
+      "text": "melindungi",
+      "startSec": 15.896,
+      "endSec": 16.675
+    },
+    {
+      "text": "Bibi",
+      "startSec": 16.675,
+      "endSec": 16.986
+    },
+    {
+      "text": "May",
+      "startSec": 16.986,
+      "endSec": 17.22
+    },
+    {
+      "text": "dan",
+      "startSec": 17.22,
+      "endSec": 17.453
+    },
+    {
+      "text": "Mary",
+      "startSec": 17.453,
+      "endSec": 17.765,
+      "isKeyword": true
+    },
+    {
+      "text": "Jane",
+      "startSec": 17.765,
+      "endSec": 18.076,
+      "isKeyword": true
+    },
+    {
+      "text": "dari",
+      "startSec": 18.076,
+      "endSec": 18.388
+    },
+    {
+      "text": "amukan",
+      "startSec": 18.388,
+      "endSec": 18.855
+    },
+    {
+      "text": "Green",
+      "startSec": 18.855,
+      "endSec": 19.245
+    },
+    {
+      "text": "Goblin.",
+      "startSec": 19.245,
+      "endSec": 19.852,
+      "isKeyword": true
+    },
+    {
+      "text": "Semburan",
+      "startSec": 20.579,
+      "endSec": 21.22
+    },
+    {
+      "text": "api",
+      "startSec": 21.22,
+      "endSec": 21.46
+    },
+    {
+      "text": "Human",
+      "startSec": 21.46,
+      "endSec": 21.86
+    },
+    {
+      "text": "Torch",
+      "startSec": 21.86,
+      "endSec": 22.26,
+      "isKeyword": true
+    },
+    {
+      "text": "pun",
+      "startSec": 22.26,
+      "endSec": 22.5
+    },
+    {
+      "text": "gagal",
+      "startSec": 22.5,
+      "endSec": 22.9
+    },
+    {
+      "text": "menghentikannya",
+      "startSec": 22.9,
+      "endSec": 24.101
+    },
+    {
+      "text": "karena",
+      "startSec": 24.101,
+      "endSec": 24.581
+    },
+    {
+      "text": "Goblin",
+      "startSec": 24.581,
+      "endSec": 25.061,
+      "isKeyword": true
+    },
+    {
+      "text": "justru",
+      "startSec": 25.061,
+      "endSec": 25.541
+    },
+    {
+      "text": "menyerap",
+      "startSec": 25.541,
+      "endSec": 26.181
+    },
+    {
+      "text": "energi",
+      "startSec": 26.181,
+      "endSec": 26.661
+    },
+    {
+      "text": "api",
+      "startSec": 26.661,
+      "endSec": 26.902
+    },
+    {
+      "text": "itu",
+      "startSec": 26.902,
+      "endSec": 27.142
+    },
+    {
+      "text": "sampai",
+      "startSec": 27.142,
+      "endSec": 27.622
+    },
+    {
+      "text": "kekuatannya",
+      "startSec": 27.622,
+      "endSec": 28.502
+    },
+    {
+      "text": "menggila!",
+      "startSec": 28.502,
+      "endSec": 29.286
+    },
+    {
+      "text": "Tepat",
+      "startSec": 29.818,
+      "endSec": 30.203
+    },
+    {
+      "text": "saat",
+      "startSec": 30.203,
+      "endSec": 30.51
+    },
+    {
+      "text": "Goblin",
+      "startSec": 30.51,
+      "endSec": 30.972,
+      "isKeyword": true
+    },
+    {
+      "text": "hendak",
+      "startSec": 30.972,
+      "endSec": 31.433
+    },
+    {
+      "text": "menghabisi",
+      "startSec": 31.433,
+      "endSec": 32.202
+    },
+    {
+      "text": "Peter,",
+      "startSec": 32.202,
+      "endSec": 32.763,
+      "isKeyword": true
+    },
+    {
+      "text": "Mary",
+      "startSec": 32.763,
+      "endSec": 33.071,
+      "isKeyword": true
+    },
+    {
+      "text": "Jane",
+      "startSec": 33.071,
+      "endSec": 33.378,
+      "isKeyword": true
+    },
+    {
+      "text": "nekat",
+      "startSec": 33.378,
+      "endSec": 33.763
+    },
+    {
+      "text": "menabrakkan",
+      "startSec": 33.763,
+      "endSec": 34.608
+    },
+    {
+      "text": "truk",
+      "startSec": 34.608,
+      "endSec": 34.916
+    },
+    {
+      "text": "boks",
+      "startSec": 34.916,
+      "endSec": 35.223
+    },
+    {
+      "text": "ke",
+      "startSec": 35.223,
+      "endSec": 35.393
+    },
+    {
+      "text": "tubuh",
+      "startSec": 35.393,
+      "endSec": 35.777
+    },
+    {
+      "text": "monster",
+      "startSec": 35.777,
+      "endSec": 36.315
+    },
+    {
+      "text": "itu!",
+      "startSec": 36.315,
+      "endSec": 36.684
+    },
+    {
+      "text": "Dengan",
+      "startSec": 37.188,
+      "endSec": 37.609
+    },
+    {
+      "text": "sisa",
+      "startSec": 37.609,
+      "endSec": 37.889
+    },
+    {
+      "text": "tenaga",
+      "startSec": 37.889,
+      "endSec": 38.31
+    },
+    {
+      "text": "terakhirnya,",
+      "startSec": 38.31,
+      "endSec": 39.242
+    },
+    {
+      "text": "Peter",
+      "startSec": 39.242,
+      "endSec": 39.593,
+      "isKeyword": true
+    },
+    {
+      "text": "mengangkat",
+      "startSec": 39.593,
+      "endSec": 40.294
+    },
+    {
+      "text": "bangkai",
+      "startSec": 40.294,
+      "endSec": 40.784
+    },
+    {
+      "text": "truk",
+      "startSec": 40.784,
+      "endSec": 41.065
+    },
+    {
+      "text": "tersebut",
+      "startSec": 41.065,
+      "endSec": 41.625
+    },
+    {
+      "text": "dan",
+      "startSec": 41.625,
+      "endSec": 41.836
+    },
+    {
+      "text": "menghantamkannya",
+      "startSec": 41.836,
+      "endSec": 42.957
+    },
+    {
+      "text": "ke",
+      "startSec": 42.957,
+      "endSec": 43.111
+    },
+    {
+      "text": "arah",
+      "startSec": 43.111,
+      "endSec": 43.392
+    },
+    {
+      "text": "Goblin",
+      "startSec": 43.392,
+      "endSec": 43.812,
+      "isKeyword": true
+    },
+    {
+      "text": "hingga",
+      "startSec": 43.812,
+      "endSec": 44.233
+    },
+    {
+      "text": "meledak",
+      "startSec": 44.233,
+      "endSec": 44.724,
+      "isKeyword": true
+    },
+    {
+      "text": "hebat.",
+      "startSec": 44.724,
+      "endSec": 45.2
+    },
+    {
+      "text": "Dalam",
+      "startSec": 45.804,
+      "endSec": 46.204
+    },
+    {
+      "text": "pelukan",
+      "startSec": 46.204,
+      "endSec": 46.762
+    },
+    {
+      "text": "Bibi",
+      "startSec": 46.762,
+      "endSec": 47.082
+    },
+    {
+      "text": "May,",
+      "startSec": 47.082,
+      "endSec": 47.505
+    },
+    {
+      "text": "Peter",
+      "startSec": 47.505,
+      "endSec": 47.904,
+      "isKeyword": true
+    },
+    {
+      "text": "mengembuskan",
+      "startSec": 47.904,
+      "endSec": 48.862
+    },
+    {
+      "text": "napas",
+      "startSec": 48.862,
+      "endSec": 49.261
+    },
+    {
+      "text": "terakhir",
+      "startSec": 49.261,
+      "endSec": 49.9
+    },
+    {
+      "text": "dengan",
+      "startSec": 49.9,
+      "endSec": 50.379
+    },
+    {
+      "text": "senyum",
+      "startSec": 50.379,
+      "endSec": 50.858
+    },
+    {
+      "text": "lega,",
+      "startSec": 50.858,
+      "endSec": 51.361
+    },
+    {
+      "text": "namun",
+      "startSec": 51.361,
+      "endSec": 51.76
+    },
+    {
+      "text": "di",
+      "startSec": 51.76,
+      "endSec": 51.936
+    },
+    {
+      "text": "tengah",
+      "startSec": 51.936,
+      "endSec": 52.415
+    },
+    {
+      "text": "kobaran",
+      "startSec": 52.415,
+      "endSec": 52.974
+    },
+    {
+      "text": "api,",
+      "startSec": 52.974,
+      "endSec": 53.397
+    },
+    {
+      "text": "Norman",
+      "startSec": 53.397,
+      "endSec": 53.876,
+      "isKeyword": true
+    },
+    {
+      "text": "Osborn",
+      "startSec": 53.876,
+      "endSec": 54.355,
+      "isKeyword": true
+    },
+    {
+      "text": "justru",
+      "startSec": 54.355,
+      "endSec": 54.834
+    },
+    {
+      "text": "bangkit",
+      "startSec": 54.834,
+      "endSec": 55.393
+    },
+    {
+      "text": "kembali",
+      "startSec": 55.393,
+      "endSec": 55.952
+    },
+    {
+      "text": "dengan",
+      "startSec": 55.952,
+      "endSec": 56.431
+    },
+    {
+      "text": "senyum",
+      "startSec": 56.431,
+      "endSec": 56.91
+    },
+    {
+      "text": "dingin",
+      "startSec": 56.91,
+      "endSec": 57.389
+    },
+    {
+      "text": "yang",
+      "startSec": 57.389,
+      "endSec": 57.708
+    },
+    {
+      "text": "mengerikan.",
+      "startSec": 57.708,
+      "endSec": 58.65
+    },
+    {
+      "text": "Mundur",
+      "startSec": 59.098,
+      "endSec": 59.56
+    },
+    {
+      "text": "sebelas",
+      "startSec": 59.56,
+      "endSec": 60.1,
+      "isKeyword": true
+    },
+    {
+      "text": "bulan",
+      "startSec": 60.1,
+      "endSec": 60.485
+    },
+    {
+      "text": "sebelum",
+      "startSec": 60.485,
+      "endSec": 61.024
+    },
+    {
+      "text": "tragedi",
+      "startSec": 61.024,
+      "endSec": 61.563
+    },
+    {
+      "text": "itu,",
+      "startSec": 61.563,
+      "endSec": 61.987
+    },
+    {
+      "text": "di",
+      "startSec": 61.987,
+      "endSec": 62.141
+    },
+    {
+      "text": "laboratorium",
+      "startSec": 62.141,
+      "endSec": 63.065
+    },
+    {
+      "text": "rahasia",
+      "startSec": 63.065,
+      "endSec": 63.604
+    },
+    {
+      "text": "Osborn",
+      "startSec": 63.604,
+      "endSec": 64.066,
+      "isKeyword": true
+    },
+    {
+      "text": "Industries,",
+      "startSec": 64.066,
+      "endSec": 65.029
+    },
+    {
+      "text": "Norman",
+      "startSec": 65.029,
+      "endSec": 65.491,
+      "isKeyword": true
+    },
+    {
+      "text": "memaksa",
+      "startSec": 65.491,
+      "endSec": 66.03
+    },
+    {
+      "text": "ilmuwan",
+      "startSec": 66.03,
+      "endSec": 66.569
+    },
+    {
+      "text": "Dr.",
+      "startSec": 66.569,
+      "endSec": 66.916
+    },
+    {
+      "text": "Conrad",
+      "startSec": 66.916,
+      "endSec": 67.378,
+      "isKeyword": true
+    },
+    {
+      "text": "Markus",
+      "startSec": 67.378,
+      "endSec": 67.84,
+      "isKeyword": true
+    },
+    {
+      "text": "merekayasa",
+      "startSec": 67.84,
+      "endSec": 68.61
+    },
+    {
+      "text": "ulang",
+      "startSec": 68.61,
+      "endSec": 68.995
+    },
+    {
+      "text": "formula",
+      "startSec": 68.995,
+      "endSec": 69.534
+    },
+    {
+      "text": "yang",
+      "startSec": 69.534,
+      "endSec": 69.842
+    },
+    {
+      "text": "dulu",
+      "startSec": 69.842,
+      "endSec": 70.15
+    },
+    {
+      "text": "menciptakan",
+      "startSec": 70.15,
+      "endSec": 70.998
+    },
+    {
+      "text": "Spider-Man.",
+      "startSec": 70.998,
+      "endSec": 71.883,
+      "isKeyword": true
+    },
+    {
+      "text": "Dari",
+      "startSec": 72.215,
+      "endSec": 72.542
+    },
+    {
+      "text": "eksperimen",
+      "startSec": 72.542,
+      "endSec": 73.36
+    },
+    {
+      "text": "terlarang",
+      "startSec": 73.36,
+      "endSec": 74.096
+    },
+    {
+      "text": "itu,",
+      "startSec": 74.096,
+      "endSec": 74.546
+    },
+    {
+      "text": "lahirlah",
+      "startSec": 74.546,
+      "endSec": 75.201
+    },
+    {
+      "text": "Laba-Laba",
+      "startSec": 75.201,
+      "endSec": 75.855,
+      "isKeyword": true
+    },
+    {
+      "text": "bernomor",
+      "startSec": 75.855,
+      "endSec": 76.509
+    },
+    {
+      "text": "42,",
+      "startSec": 76.509,
+      "endSec": 76.877,
+      "isKeyword": true
+    },
+    {
+      "text": "dan",
+      "startSec": 76.877,
+      "endSec": 77.123
+    },
+    {
+      "text": "saat",
+      "startSec": 77.123,
+      "endSec": 77.45
+    },
+    {
+      "text": "sang",
+      "startSec": 77.45,
+      "endSec": 77.777
+    },
+    {
+      "text": "ilmuwan",
+      "startSec": 77.777,
+      "endSec": 78.349
+    },
+    {
+      "text": "lengah",
+      "startSec": 78.349,
+      "endSec": 78.84
+    },
+    {
+      "text": "kelelahan,",
+      "startSec": 78.84,
+      "endSec": 79.781
+    },
+    {
+      "text": "laba-laba",
+      "startSec": 79.781,
+      "endSec": 80.435,
+      "isKeyword": true
+    },
+    {
+      "text": "hasil",
+      "startSec": 80.435,
+      "endSec": 80.844
+    },
+    {
+      "text": "rekayasa",
+      "startSec": 80.844,
+      "endSec": 81.498
+    },
+    {
+      "text": "genetika",
+      "startSec": 81.498,
+      "endSec": 82.152
+    },
+    {
+      "text": "itu",
+      "startSec": 82.152,
+      "endSec": 82.398
+    },
+    {
+      "text": "diam-diam",
+      "startSec": 82.398,
+      "endSec": 83.052
+    },
+    {
+      "text": "menyelinap",
+      "startSec": 83.052,
+      "endSec": 83.87
+    },
+    {
+      "text": "kabur",
+      "startSec": 83.87,
+      "endSec": 84.279,
+      "isKeyword": true
+    },
+    {
+      "text": "dari",
+      "startSec": 84.279,
+      "endSec": 84.606
+    },
+    {
+      "text": "tabung",
+      "startSec": 84.606,
+      "endSec": 85.097
+    },
+    {
+      "text": "kaca!",
+      "startSec": 85.097,
+      "endSec": 85.628,
+      "isKeyword": true
+    },
+    {
+      "text": "Setelah",
+      "startSec": 86.059,
+      "endSec": 86.574
+    },
+    {
+      "text": "identitas",
+      "startSec": 86.574,
+      "endSec": 87.235
+    },
+    {
+      "text": "jahat",
+      "startSec": 87.235,
+      "endSec": 87.603
+    },
+    {
+      "text": "Norman",
+      "startSec": 87.603,
+      "endSec": 88.044,
+      "isKeyword": true
+    },
+    {
+      "text": "terbongkar",
+      "startSec": 88.044,
+      "endSec": 88.778
+    },
+    {
+      "text": "dan",
+      "startSec": 88.778,
+      "endSec": 88.999
+    },
+    {
+      "text": "lab",
+      "startSec": 88.999,
+      "endSec": 89.219
+    },
+    {
+      "text": "itu",
+      "startSec": 89.219,
+      "endSec": 89.44
+    },
+    {
+      "text": "terbengkalai,",
+      "startSec": 89.44,
+      "endSec": 90.506
+    },
+    {
+      "text": "seorang",
+      "startSec": 90.506,
+      "endSec": 91.02
+    },
+    {
+      "text": "pencuri",
+      "startSec": 91.02,
+      "endSec": 91.534
+    },
+    {
+      "text": "berteknologi",
+      "startSec": 91.534,
+      "endSec": 92.416
+    },
+    {
+      "text": "tinggi",
+      "startSec": 92.416,
+      "endSec": 92.857
+    },
+    {
+      "text": "berjuluk",
+      "startSec": 92.857,
+      "endSec": 93.445
+    },
+    {
+      "text": "The",
+      "startSec": 93.445,
+      "endSec": 93.666
+    },
+    {
+      "text": "Prowler",
+      "startSec": 93.666,
+      "endSec": 94.18,
+      "isKeyword": true
+    },
+    {
+      "text": "menyusup",
+      "startSec": 94.18,
+      "endSec": 94.768
+    },
+    {
+      "text": "di",
+      "startSec": 94.768,
+      "endSec": 94.915
+    },
+    {
+      "text": "tengah",
+      "startSec": 94.915,
+      "endSec": 95.356
+    },
+    {
+      "text": "malam",
+      "startSec": 95.356,
+      "endSec": 95.723
+    },
+    {
+      "text": "dan",
+      "startSec": 95.723,
+      "endSec": 95.944
+    },
+    {
+      "text": "membobol",
+      "startSec": 95.944,
+      "endSec": 96.532
+    },
+    {
+      "text": "brankas",
+      "startSec": 96.532,
+      "endSec": 97.046,
+      "isKeyword": true
+    },
+    {
+      "text": "rahasia.",
+      "startSec": 97.046,
+      "endSec": 97.744
+    },
+    {
+      "text": "Tanpa",
+      "startSec": 98.164,
+      "endSec": 98.652
+    },
+    {
+      "text": "ia",
+      "startSec": 98.652,
+      "endSec": 98.848
+    },
+    {
+      "text": "sadari,",
+      "startSec": 98.848,
+      "endSec": 99.677
+    },
+    {
+      "text": "Laba-Laba",
+      "startSec": 99.677,
+      "endSec": 100.458,
+      "isKeyword": true
+    },
+    {
+      "text": "42",
+      "startSec": 100.458,
+      "endSec": 100.653,
+      "isKeyword": true
+    },
+    {
+      "text": "merayap",
+      "startSec": 100.653,
+      "endSec": 101.337
+    },
+    {
+      "text": "masuk",
+      "startSec": 101.337,
+      "endSec": 101.825
+    },
+    {
+      "text": "ke",
+      "startSec": 101.825,
+      "endSec": 102.02
+    },
+    {
+      "text": "dalam",
+      "startSec": 102.02,
+      "endSec": 102.508
+    },
+    {
+      "text": "tas",
+      "startSec": 102.508,
+      "endSec": 102.801
+    },
+    {
+      "text": "ranselnya",
+      "startSec": 102.801,
+      "endSec": 103.679,
+      "isKeyword": true
+    },
+    {
+      "text": "sebelum",
+      "startSec": 103.679,
+      "endSec": 104.362
+    },
+    {
+      "text": "ia",
+      "startSec": 104.362,
+      "endSec": 104.558
+    },
+    {
+      "text": "kabur",
+      "startSec": 104.558,
+      "endSec": 105.046,
+      "isKeyword": true
+    },
+    {
+      "text": "ke",
+      "startSec": 105.046,
+      "endSec": 105.241
+    },
+    {
+      "text": "kegelapan!",
+      "startSec": 105.241,
+      "endSec": 106.363
+    },
+    {
+      "text": "Dan",
+      "startSec": 106.363,
+      "endSec": 106.595
+    },
+    {
+      "text": "pencuri",
+      "startSec": 106.595,
+      "endSec": 107.136
+    },
+    {
+      "text": "itu",
+      "startSec": 107.136,
+      "endSec": 107.368
+    },
+    {
+      "text": "ternyata",
+      "startSec": 107.368,
+      "endSec": 107.987
+    },
+    {
+      "text": "adalah",
+      "startSec": 107.987,
+      "endSec": 108.451
+    },
+    {
+      "text": "Paman",
+      "startSec": 108.451,
+      "endSec": 108.837,
+      "isKeyword": true
+    },
+    {
+      "text": "Aaron,",
+      "startSec": 108.837,
+      "endSec": 109.417,
+      "isKeyword": true
+    },
+    {
+      "text": "paman",
+      "startSec": 109.417,
+      "endSec": 109.804,
+      "isKeyword": true
+    },
+    {
+      "text": "dari",
+      "startSec": 109.804,
+      "endSec": 110.113
+    },
+    {
+      "text": "Miles",
+      "startSec": 110.113,
+      "endSec": 110.499,
+      "isKeyword": true
+    },
+    {
+      "text": "Morales.",
+      "startSec": 110.499,
+      "endSec": 111.234,
+      "isKeyword": true
+    },
+    {
+      "text": "Lanjut",
+      "startSec": 111.234,
+      "endSec": 111.698
+    },
+    {
+      "text": "Part",
+      "startSec": 111.698,
+      "endSec": 112.007,
+      "isKeyword": true
+    },
+    {
+      "text": "2",
+      "startSec": 112.007,
+      "endSec": 112.161,
+      "isKeyword": true
+    },
+    {
+      "text": "ya!",
+      "startSec": 112.161,
+      "endSec": 112.509
+    }
+  ]
+}
